@@ -36,6 +36,7 @@ untuk menandai akhir pesan saat proses ekstraksi.
 
 # Diagram Alur Sistem
 
+![Diagram Alir](diagram_alir_project.png)
 Proses steganografi terdiri dari dua tahap utama, yaitu **Embedding (Penyisipan Pesan)** dan **Extraction (Ekstraksi Pesan)**.
 
 ---
